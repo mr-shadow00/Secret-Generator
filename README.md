@@ -20,3 +20,9 @@ on casaos or zimaos do those things
   <img src="Screenshots/ss.png" width="600">
 </p>
    
+
+
+## Offline use
+
+Fonts are bundled locally (fonts/ and fonts.css), so the page looks the same with no internet.
+The generator itself runs entirely in the browser and never needed internet.
